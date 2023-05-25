@@ -7,8 +7,7 @@
 
 ## Installation: 
 * sudo apt install curl
-* curl -sSL https://install.python-poetry.org | python3 –
-* Open bashrc file (vim ~/.bashrc) and add export PATH = $PATH:$HOME/.local/bin
+* curl -sSL https://install.python-poetry.org | python3 – Open bashrc file (vim ~/.bashrc) and add export PATH = $PATH:$HOME/.local/bin
 
 
 Virtual environment is a copy of your python installation. Any python package manager install all packages for that particular python installation.  It’s better to set up a directory where poetry set up python and its packages.
